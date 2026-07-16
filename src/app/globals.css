@@ -1,0 +1,317 @@
+@import 'tailwindcss';
+@import '@appica/ui-react/styles.css';
+
+@source '@appica/ui-react';
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-shell: var(--shell);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-surface-muted: var(--surface-muted);
+  --color-surface-inset: var(--surface-inset);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-faint: var(--accent-faint);
+  --color-ink: var(--ink);
+  --color-ink-hover: var(--ink-hover);
+  --color-ink-foreground: var(--ink-foreground);
+}
+
+:root {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+  --icon-squircle-bg: var(--ink);
+  --icon-squircle-fg: var(--ink-foreground);
+}
+
+html:root,
+html.light {
+  color-scheme: light;
+
+  /* Rose Ink foundations */
+  --canvas: #ded7d8;
+  --shell: #f1eded;
+  --surface: #fcfafb;
+  --surface-raised: #ffffff;
+  --surface-muted: #f3f0f1;
+  --surface-inset: #ece9ea;
+
+  --foreground: #151415;
+  --foreground-muted: #777276;
+  --foreground-subtle: #aaa4a7;
+
+  --border: #e1dcde;
+  --border-strong: #d2cbce;
+
+  --accent: #d52f5c;
+  --accent-hover: #c72550;
+  --accent-foreground: #ffffff;
+  --accent-soft: #f9e5ec;
+  --accent-faint: #fff3f7;
+
+  --ink: #121212;
+  --ink-hover: #242124;
+  --ink-foreground: #ffffff;
+
+  /* Appica semantic bridge */
+  --foreground-subtle: #aaa4a7;
+  --foreground-muted: #777276;
+  --foreground-strong: #514c4f;
+  --foreground-emphasis: #2c292b;
+  --foreground-intense: #151415;
+  --foreground-inverse: #ffffff;
+
+  --background: var(--surface);
+  --background-subtle: var(--canvas);
+  --background-muted: var(--surface-muted);
+  --background-strong: var(--surface-inset);
+  --background-inverse: var(--ink);
+
+  --border-muted: #ede9ea;
+  --border-emphasis: #bdb5b9;
+  --border-intense: #8f878b;
+  --border-inverse: #3a3638;
+  --border-overlay: rgb(255 255 255 / 72%);
+
+  --primary: var(--accent);
+  --primary-subtle: var(--accent-faint);
+  --primary-soft: var(--accent-soft);
+  --primary-muted: var(--accent-hover);
+  --primary-strong: #af1f47;
+  --primary-foreground: var(--accent-foreground);
+
+  --secondary: var(--ink);
+  --secondary-subtle: rgb(18 18 18 / 8%);
+  --secondary-soft: rgb(18 18 18 / 14%);
+  --secondary-muted: var(--ink-hover);
+  --secondary-strong: #090909;
+  --secondary-emphasis: var(--ink);
+  --secondary-intense: #000000;
+  --secondary-foreground: var(--ink-foreground);
+
+  --focus-ring: var(--accent);
+  --focus-ring-input: rgb(213 47 92 / 20%);
+  --focus-ring-primary: rgb(213 47 92 / 36%);
+  --focus-ring-secondary: rgb(18 18 18 / 26%);
+  --shadow-color: rgb(49 35 40 / 10%);
+  --selection-color: rgb(213 47 92 / 16%);
+
+  --calendar-work-bg: #e9e4e6;
+  --calendar-work-border: #c6bec2;
+  --calendar-work-foreground: #393537;
+  --calendar-personal-bg: #f9e5ec;
+  --calendar-personal-border: #e7a8bb;
+  --calendar-personal-foreground: #861b39;
+
+  --stripe-line: rgb(213 47 92 / 22%);
+  --stripe-base: rgb(213 47 92 / 6%);
+  --glass-surface: rgb(255 255 255 / 74%);
+  --card-shadow: 0 1px 2px rgb(42 29 34 / 5%), 0 10px 28px rgb(42 29 34 / 6%);
+  --glass-shadow: 0 8px 30px rgb(42 29 34 / 8%);
+  --radius: 0.75rem;
+}
+
+html.dark {
+  color-scheme: dark;
+
+  --canvas: #171416;
+  --shell: #1d191b;
+  --surface: #242023;
+  --surface-raised: #2b2629;
+  --surface-muted: #211d1f;
+  --surface-inset: #191618;
+
+  --foreground: #f5f0f2;
+  --foreground-muted: #aaa2a6;
+  --foreground-subtle: #756f72;
+
+  --border: #393237;
+  --border-strong: #4c4248;
+
+  --accent: #ef6489;
+  --accent-hover: #f47a9b;
+  --accent-foreground: #211217;
+  --accent-soft: #4a2030;
+  --accent-faint: #2f1921;
+
+  --ink: #0e0d0e;
+  --ink-hover: #1a1819;
+  --ink-foreground: #ffffff;
+
+  --foreground-strong: #c8c0c4;
+  --foreground-emphasis: #e2dbde;
+  --foreground-intense: #f5f0f2;
+  --foreground-inverse: #171416;
+
+  --background: var(--surface);
+  --background-subtle: var(--canvas);
+  --background-muted: var(--surface-muted);
+  --background-strong: var(--surface-inset);
+  --background-inverse: #f5f0f2;
+
+  --border-muted: #2e292c;
+  --border-emphasis: #665b61;
+  --border-intense: #81757b;
+  --border-inverse: #ddd5d9;
+  --border-overlay: rgb(255 255 255 / 11%);
+
+  --primary: var(--accent);
+  --primary-subtle: var(--accent-faint);
+  --primary-soft: var(--accent-soft);
+  --primary-muted: var(--accent-hover);
+  --primary-strong: #ff91ae;
+  --primary-foreground: var(--accent-foreground);
+
+  --secondary: var(--ink);
+  --secondary-subtle: rgb(255 255 255 / 7%);
+  --secondary-soft: rgb(255 255 255 / 12%);
+  --secondary-muted: var(--ink-hover);
+  --secondary-strong: #050505;
+  --secondary-emphasis: #f5f0f2;
+  --secondary-intense: #ffffff;
+  --secondary-foreground: var(--ink-foreground);
+
+  --focus-ring: var(--accent);
+  --focus-ring-input: rgb(239 100 137 / 22%);
+  --focus-ring-primary: rgb(239 100 137 / 40%);
+  --focus-ring-secondary: rgb(255 255 255 / 24%);
+  --shadow-color: rgb(0 0 0 / 34%);
+  --selection-color: rgb(239 100 137 / 23%);
+
+  --calendar-work-bg: #322e30;
+  --calendar-work-border: #5e565a;
+  --calendar-work-foreground: #e3dade;
+  --calendar-personal-bg: #4a2030;
+  --calendar-personal-border: #8e3b54;
+  --calendar-personal-foreground: #ffd8e4;
+
+  --stripe-line: rgb(239 100 137 / 24%);
+  --stripe-base: rgb(239 100 137 / 7%);
+  --glass-surface: rgb(36 32 35 / 78%);
+  --card-shadow: 0 1px 1px rgb(0 0 0 / 18%), 0 12px 32px rgb(0 0 0 / 17%);
+  --glass-shadow: 0 10px 34px rgb(0 0 0 / 22%);
+}
+
+body {
+  background: var(--canvas);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  font-feature-settings: "ss01" 1, "cv02" 1, "cv03" 1, "cv04" 1;
+  overflow-x: hidden;
+}
+
+button,
+a,
+input,
+textarea {
+  letter-spacing: 0;
+}
+
+::selection {
+  background: var(--selection-color);
+  color: var(--foreground-intense);
+}
+
+.rose-ink-shell {
+  background:
+    radial-gradient(circle at 82% 0%, color-mix(in srgb, var(--accent-faint) 68%, transparent) 0, transparent 28rem),
+    var(--canvas);
+}
+
+.rose-ink-sidebar {
+  background: color-mix(in srgb, var(--shell) 96%, transparent);
+  box-shadow: 10px 0 34px rgb(42 29 34 / 4%);
+}
+
+.rose-ink-glass {
+  background: var(--glass-surface);
+  box-shadow: var(--glass-shadow);
+  -webkit-backdrop-filter: blur(14px) saturate(118%);
+  backdrop-filter: blur(14px) saturate(118%);
+}
+
+.rose-ink-card {
+  position: relative;
+  background: var(--surface);
+  border-color: var(--border);
+  box-shadow: var(--card-shadow);
+}
+
+.rose-ink-card::before {
+  position: absolute;
+  top: -1px;
+  right: 1rem;
+  width: 3.5rem;
+  height: 4px;
+  border-radius: 0 0 999px 999px;
+  background: repeating-linear-gradient(
+    135deg,
+    var(--stripe-line) 0 4px,
+    var(--stripe-base) 4px 8px
+  );
+  content: "";
+  pointer-events: none;
+}
+
+.rose-ink-mark {
+  position: relative;
+  overflow: hidden;
+  border-color: rgb(255 255 255 / 9%);
+  background: var(--ink);
+  color: var(--ink-foreground);
+  box-shadow: 0 8px 18px rgb(18 18 18 / 16%);
+}
+
+.rose-ink-mark::after,
+.rose-ink-stripes {
+  background: repeating-linear-gradient(
+    135deg,
+    rgb(255 255 255 / 15%) 0 4px,
+    transparent 4px 9px
+  );
+}
+
+.rose-ink-mark::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  opacity: 0.55;
+  pointer-events: none;
+  transform: translateX(55%);
+}
+
+.rose-ink-icon-squircle {
+  background: var(--icon-squircle-bg);
+  color: var(--icon-squircle-fg);
+}
+
+[data-slot="tabs-indicator"][class~="bg-foreground-intense"] {
+  background: var(--accent);
+}
+
+[data-slot="input"],
+[data-slot="textarea"],
+[data-slot="input-wrapper"],
+[data-slot="textarea-wrapper"] {
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 28%);
+}
+
+[data-slot="dialog-popup"] {
+  border-color: color-mix(in srgb, var(--border-strong) 75%, transparent);
+}
+
+[data-slot="dialog-content"] {
+  background: var(--surface-raised);
+  box-shadow: var(--card-shadow);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .rose-ink-glass {
+    background: var(--surface-raised);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}

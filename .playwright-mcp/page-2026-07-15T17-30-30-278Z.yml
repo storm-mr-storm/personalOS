@@ -1,0 +1,473 @@
+- generic [ref=e2]:
+  - link "Skip to content" [ref=e3] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=e4]:
+    - complementary "Primary" [ref=e5]:
+      - generic [ref=e10]:
+        - paragraph [ref=e11]: Command Center
+        - paragraph [ref=e12]: Focus. Execute. Grow.
+      - navigation "Main navigation" [ref=e13]:
+        - list [ref=e14]:
+          - listitem [ref=e15]:
+            - link "Overview" [ref=e16] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e20]:
+            - link "News" [ref=e21] [cursor=pointer]:
+              - /url: /news
+          - listitem [ref=e25]:
+            - link "Work" [ref=e26] [cursor=pointer]:
+              - /url: /work
+          - listitem [ref=e30]:
+            - link "Daily Tasks" [ref=e31] [cursor=pointer]:
+              - /url: /tasks
+          - listitem [ref=e35]:
+            - link "Nutrition" [ref=e36] [cursor=pointer]:
+              - /url: /nutrition
+          - listitem [ref=e40]:
+            - link "Calendar" [ref=e41] [cursor=pointer]:
+              - /url: /calendar
+          - listitem [ref=e45]:
+            - link "Life Goals" [ref=e46] [cursor=pointer]:
+              - /url: /goals
+        - list [ref=e53]:
+          - listitem [ref=e54]:
+            - link "Notes" [ref=e55] [cursor=pointer]:
+              - /url: /notes
+          - listitem [ref=e59]:
+            - link "Archive" [ref=e60] [cursor=pointer]:
+              - /url: /archive
+          - listitem [ref=e64]:
+            - link "Settings" [ref=e65] [cursor=pointer]:
+              - /url: /settings
+      - link "Matthew Storm View profile" [ref=e69] [cursor=pointer]:
+        - /url: /settings
+        - generic [ref=e73]:
+          - generic [ref=e74]: Matthew Storm
+          - generic [ref=e75]: View profile
+    - generic [ref=e78]:
+      - banner [ref=e79]:
+        - generic [ref=e80]:
+          - generic [ref=e82]:
+            - paragraph [ref=e83]: Good morning, Matthew
+            - paragraph [ref=e84]: Saturday, July 11, 2026
+          - generic [ref=e85]:
+            - button "Switch to dark theme" [ref=e86] [cursor=pointer]
+            - button "Quick Capture" [ref=e90] [cursor=pointer]
+            - button "Notifications, 3 unread" [ref=e94]:
+              - generic [ref=e97]: "3"
+      - main [ref=e98]:
+        - generic [ref=e99]:
+          - region [ref=e100]:
+            - generic [ref=e101]:
+              - heading "Chief of Staff Brief" [level=2] [ref=e105]
+              - generic [ref=e106]: Updated 7:15 AM
+            - generic [ref=e111]:
+              - generic [ref=e112]:
+                - paragraph [ref=e113]: Your day is moderately busy. You have four scheduled events, three priority work tasks, and two personal tasks still open. Your upper-body workout is planned for this afternoon. Product launch work is progressing, but the onboarding review needs attention before Friday.
+                - generic [ref=e114]:
+                  - generic [ref=e115]:
+                    - term [ref=e116]: Focus time
+                    - definition [ref=e117]: 2h 30m
+                  - generic [ref=e118]:
+                    - term [ref=e119]: Meetings
+                    - definition [ref=e120]: 2 today
+                  - generic [ref=e121]:
+                    - term [ref=e122]: Open tasks
+                    - definition [ref=e123]: 4 items
+              - generic [ref=e124]:
+                - heading "Priority sequence" [level=3] [ref=e125]
+                - list [ref=e126]:
+                  - listitem [ref=e127]:
+                    - generic [ref=e131]: "Morning focus: Resolve the Q3 roadmap tradeoff"
+                  - listitem [ref=e133]:
+                    - generic [ref=e137]: "Afternoon focus: Protect the training window"
+                  - listitem [ref=e139]:
+                    - generic [ref=e143]: "Evening focus: Leave work on time"
+          - region [ref=e145]:
+            - generic [ref=e146]:
+              - heading "Today at a Glance" [level=2] [ref=e151]
+              - paragraph [ref=e152]: 10 tasks open
+            - generic [ref=e153]:
+              - region [ref=e154]:
+                - generic [ref=e155]:
+                  - heading "Weekly Calendar" [level=2] [ref=e159]
+                  - generic [ref=e160]: Week View
+                - generic [ref=e162]:
+                  - generic [ref=e163]:
+                    - paragraph [ref=e164]: Jul 13 - 19, 2026
+                    - generic [ref=e165]:
+                      - generic [ref=e166]:
+                        - generic [ref=e167]: Work
+                        - generic [ref=e169]: Personal
+                      - generic [ref=e171]:
+                        - button "Previous week" [ref=e172] [cursor=pointer]
+                        - button "Next week" [ref=e175] [cursor=pointer]
+                  - generic [ref=e178]:
+                    - generic [ref=e179]:
+                      - generic [ref=e181]:
+                        - generic [ref=e182]: M
+                        - generic [ref=e183]: "13"
+                      - generic [ref=e184]:
+                        - generic [ref=e185]: T
+                        - generic [ref=e186]: "14"
+                      - generic [ref=e187]:
+                        - generic [ref=e188]: W
+                        - generic [ref=e189]: "15"
+                      - generic [ref=e190]:
+                        - generic [ref=e191]: T
+                        - generic [ref=e192]: "16"
+                      - generic [ref=e193]:
+                        - generic [ref=e194]: F
+                        - generic [ref=e195]: "17"
+                      - generic [ref=e196]:
+                        - generic [ref=e197]: S
+                        - generic [ref=e198]: "18"
+                      - generic [ref=e199]:
+                        - generic [ref=e200]: S
+                        - generic [ref=e201]: "19"
+                    - generic [ref=e202]:
+                      - generic [ref=e203]: 9 AM
+                      - generic [ref=e204]: 10 AM
+                      - generic [ref=e205]: 11 AM
+                      - generic [ref=e206]: 12 PM
+                      - generic [ref=e207]: 1 PM
+                      - generic [ref=e208]: 2 PM
+                      - generic [ref=e209]: 3 PM
+                      - generic [ref=e210]: 4 PM
+                      - generic [ref=e211]: 5 PM
+                      - generic [ref=e212]: 6 PM
+                      - generic [ref=e221]: Team Sync
+                      - generic [ref=e223]: Roadmap Focus Block
+                      - generic [ref=e225]: Team Sync
+                      - generic [ref=e227]: User Research Review
+                      - generic [ref=e229]: Lunch
+                      - generic [ref=e231]: Design Critique
+                      - generic [ref=e233]: Weekly Planning
+                      - generic [ref=e235]: Command Center Build Session
+                      - generic [ref=e237]: Upper-Body Workout
+                      - generic [ref=e239]: Stakeholder Review
+                      - generic [ref=e241]: Grocery Shopping
+                      - generic [ref=e243]: Product Review
+                      - generic [ref=e245]: Weekly Reflection
+                      - generic [ref=e247]: Family Activity
+                      - generic [ref=e249]: Weekly Reset
+                  - button "View full calendar" [ref=e251] [cursor=pointer]
+              - region [ref=e252]:
+                - generic [ref=e253]:
+                  - heading "Tasks" [level=2] [ref=e257]
+                  - link "Open list" [ref=e259] [cursor=pointer]:
+                    - /url: /tasks
+                - generic [ref=e261]:
+                  - tablist "Task category" [ref=e263]:
+                    - tab "work" [selected] [ref=e264] [cursor=pointer]
+                    - tab "personal" [ref=e266] [cursor=pointer]
+                  - tabpanel [ref=e268]:
+                    - generic [ref=e269]:
+                      - list [ref=e270]:
+                        - listitem [ref=e271]:
+                          - generic [ref=e272] [cursor=pointer]:
+                            - checkbox "Review onboarding prototype" [ref=e273]
+                            - checkbox [ref=e275]
+                            - generic [ref=e276]: Review onboarding prototype
+                        - listitem [ref=e277]:
+                          - generic [ref=e278] [cursor=pointer]:
+                            - checkbox "Prepare roadmap presentation" [ref=e279]
+                            - checkbox [ref=e281]
+                            - generic [ref=e282]: Prepare roadmap presentation
+                        - listitem [ref=e283]:
+                          - generic [ref=e284] [cursor=pointer]:
+                            - checkbox "Follow up on research findings" [ref=e285]
+                            - checkbox [ref=e287]
+                            - generic [ref=e288]: Follow up on research findings
+                        - listitem [ref=e289]:
+                          - generic [ref=e290] [cursor=pointer]:
+                            - checkbox "Send design critique notes" [ref=e291]
+                            - checkbox [ref=e293]
+                            - generic [ref=e294]: Send design critique notes
+                        - listitem [ref=e295]:
+                          - generic [ref=e296] [cursor=pointer]:
+                            - checkbox "Update project status" [ref=e297]
+                            - checkbox [ref=e299]
+                            - generic [ref=e300]: Update project status
+                      - generic [ref=e301]:
+                        - generic [ref=e302]: 0 complete
+                        - generic [ref=e303]: 5 remaining
+          - region [ref=e304]:
+            - generic [ref=e305]:
+              - heading "Work" [level=2] [ref=e310]
+              - paragraph [ref=e311]: 3 active priorities
+            - generic [ref=e312]:
+              - region [ref=e313]:
+                - heading "Job Overview" [level=2] [ref=e318]
+                - generic [ref=e320]:
+                  - tablist "Work profile" [ref=e322]:
+                    - tab "Full Time Job" [selected] [ref=e323] [cursor=pointer]
+                    - tab "Side Hustle" [ref=e325] [cursor=pointer]
+                  - tabpanel [ref=e327]:
+                    - paragraph [ref=e328]: FULL TIME JOB - 3 AREAS OF FOCUS
+                    - list [ref=e329]:
+                      - listitem [ref=e330]:
+                        - generic [ref=e331]:
+                          - paragraph [ref=e332]: 1. Product Leadership
+                          - generic [ref=e333]: 65%
+                        - paragraph [ref=e334]: "Next: Review roadmap feedback"
+                        - progressbar "1. Product Leadership progress 65%" [ref=e335]: x
+                      - listitem [ref=e338]:
+                        - generic [ref=e339]:
+                          - paragraph [ref=e340]: 2. User Experience
+                          - generic [ref=e341]: 50%
+                        - paragraph [ref=e342]: "Next: Synthesize research results"
+                        - progressbar "2. User Experience progress 50%" [ref=e343]: x
+                      - listitem [ref=e346]:
+                        - generic [ref=e347]:
+                          - paragraph [ref=e348]: 3. Growth & Metrics
+                          - generic [ref=e349]: 40%
+                        - paragraph [ref=e350]: "Next: Review metrics dashboard"
+                        - progressbar "3. Growth & Metrics progress 40%" [ref=e351]: x
+                    - button "View all work details" [ref=e355] [cursor=pointer]
+              - region [ref=e356]:
+                - generic [ref=e357]:
+                  - heading "Notes and Documents" [level=2] [ref=e361]
+                  - link "View notes" [ref=e363] [cursor=pointer]:
+                    - /url: /notes
+                - generic [ref=e365]:
+                  - tablist "Notes and documents" [ref=e367]:
+                    - tab "Notes" [selected] [ref=e368] [cursor=pointer]
+                    - tab "Documents" [ref=e370] [cursor=pointer]
+                  - tabpanel [ref=e372]:
+                    - list [ref=e373]:
+                      - listitem [ref=e374]:
+                        - link "Product Leadership Sync Meeting notes · Today at 9:30 AM" [ref=e375] [cursor=pointer]:
+                          - /url: /notes
+                          - generic [ref=e379]:
+                            - generic [ref=e380]: Product Leadership Sync
+                            - generic [ref=e381]: Meeting notes · Today at 9:30 AM
+                      - listitem [ref=e384]:
+                        - link "Checkout Design Review Meeting notes · Yesterday at 2:00 PM" [ref=e385] [cursor=pointer]:
+                          - /url: /notes
+                          - generic [ref=e389]:
+                            - generic [ref=e390]: Checkout Design Review
+                            - generic [ref=e391]: Meeting notes · Yesterday at 2:00 PM
+                      - listitem [ref=e394]:
+                        - link "Growth Experiments Weekly Meeting notes · Yesterday at 10:15 AM" [ref=e395] [cursor=pointer]:
+                          - /url: /notes
+                          - generic [ref=e399]:
+                            - generic [ref=e400]: Growth Experiments Weekly
+                            - generic [ref=e401]: Meeting notes · Yesterday at 10:15 AM
+                      - listitem [ref=e404]:
+                        - link "Customer Research Readout Meeting notes · Monday at 3:45 PM" [ref=e405] [cursor=pointer]:
+                          - /url: /notes
+                          - generic [ref=e409]:
+                            - generic [ref=e410]: Customer Research Readout
+                            - generic [ref=e411]: Meeting notes · Monday at 3:45 PM
+                      - listitem [ref=e414]:
+                        - link "Platform Planning Meeting notes · Friday at 11:00 AM" [ref=e415] [cursor=pointer]:
+                          - /url: /notes
+                          - generic [ref=e419]:
+                            - generic [ref=e420]: Platform Planning
+                            - generic [ref=e421]: Meeting notes · Friday at 11:00 AM
+          - region [ref=e424]:
+            - generic [ref=e425]:
+              - heading "Fitness" [level=2] [ref=e430]
+              - paragraph [ref=e431]: 1 session planned
+            - generic [ref=e432]:
+              - region [ref=e433]:
+                - generic [ref=e434]:
+                  - heading "Today’s Workout" [level=2] [ref=e438]
+                  - generic [ref=e439]: Upper body · 45 min
+                - generic [ref=e440]:
+                  - generic [ref=e441]:
+                    - generic [ref=e442]:
+                      - paragraph [ref=e443]: Strength A
+                      - paragraph [ref=e444]: Moderate intensity · Gym
+                    - generic [ref=e445]: 25%
+                  - progressbar "Workout progress 25%" [ref=e446]: x
+                  - list [ref=e449]:
+                    - listitem [ref=e450]:
+                      - generic [ref=e454]:
+                        - generic [ref=e455]: Incline dumbbell press
+                        - generic [ref=e456]: 4 sets x 8 reps
+                    - listitem [ref=e457]:
+                      - generic [ref=e459]:
+                        - generic [ref=e460]: Chest-supported row
+                        - generic [ref=e461]: 4 sets x 10 reps
+                    - listitem [ref=e462]:
+                      - generic [ref=e464]:
+                        - generic [ref=e465]: Standing overhead press
+                        - generic [ref=e466]: 3 sets x 8 reps
+                    - listitem [ref=e467]:
+                      - generic [ref=e469]:
+                        - generic [ref=e470]: Farmer carry
+                        - generic [ref=e471]: 4 rounds x 40 m
+              - region [ref=e472]:
+                - generic [ref=e473]:
+                  - heading "Nutrition" [level=2] [ref=e477]
+                  - link "View details" [ref=e479] [cursor=pointer]:
+                    - /url: /nutrition
+                - generic [ref=e480]:
+                  - generic [ref=e481]:
+                    - generic [ref=e482]:
+                      - paragraph [ref=e483]: Calories
+                      - paragraph [ref=e484]: 1,640
+                    - generic [ref=e485]:
+                      - paragraph [ref=e486]: Protein
+                      - paragraph [ref=e487]: 78 g
+                    - generic [ref=e488]:
+                      - paragraph [ref=e489]: Water
+                      - paragraph [ref=e490]: 82 oz
+                  - list [ref=e491]:
+                    - listitem [ref=e492]:
+                      - generic [ref=e495]:
+                        - generic [ref=e496]:
+                          - paragraph [ref=e497]: Drink 1 gallon of water
+                          - generic [ref=e498]: 64%
+                        - 'progressbar "Drink 1 gallon of water: 64%" [ref=e499]': x
+                    - listitem [ref=e502]:
+                      - generic [ref=e505]:
+                        - generic [ref=e506]:
+                          - paragraph [ref=e507]: Take multivitamin
+                          - generic [ref=e508]: 0%
+                        - 'progressbar "Take multivitamin: 0%" [ref=e509]': x
+                    - listitem [ref=e511]:
+                      - generic [ref=e514]:
+                        - generic [ref=e515]:
+                          - paragraph [ref=e516]: Eat 100g of protein
+                          - generic [ref=e517]: 78g / 100g
+                        - 'progressbar "Eat 100g of protein: 78g / 100g" [ref=e518]': x
+                    - listitem [ref=e521]:
+                      - generic [ref=e524]:
+                        - generic [ref=e525]:
+                          - paragraph [ref=e526]: Walk 20,000 steps
+                          - generic [ref=e527]: 8,432 / 20k
+                        - 'progressbar "Walk 20,000 steps: 8,432 / 20k" [ref=e528]': x
+          - region [ref=e531]:
+            - generic [ref=e532]:
+              - heading "Finance" [level=2] [ref=e537]
+              - paragraph [ref=e538]: Monthly review due
+            - generic [ref=e539]:
+              - region [ref=e540]:
+                - generic [ref=e541]:
+                  - heading "News" [level=2] [ref=e545]
+                  - link "View all" [ref=e547] [cursor=pointer]:
+                    - /url: /news
+                - generic [ref=e549]:
+                  - link "AI startups raise record $40B in Q2 as investor interest surges TechCrunch · 2h ago" [ref=e550] [cursor=pointer]:
+                    - /url: /news
+                    - generic [ref=e554]:
+                      - generic [ref=e555]: AI startups raise record $40B in Q2 as investor interest surges
+                      - generic [ref=e556]: TechCrunch · 2h ago
+                  - link "Productivity apps see spike in usage among remote teams The Verge · 4h ago" [ref=e557] [cursor=pointer]:
+                    - /url: /news
+                    - generic [ref=e561]:
+                      - generic [ref=e562]: Productivity apps see spike in usage among remote teams
+                      - generic [ref=e563]: The Verge · 4h ago
+                  - link "Markets steady as inflation data comes in cooler than expected Bloomberg · 6h ago" [ref=e564] [cursor=pointer]:
+                    - /url: /news
+                    - generic [ref=e568]:
+                      - generic [ref=e569]: Markets steady as inflation data comes in cooler than expected
+                      - generic [ref=e570]: Bloomberg · 6h ago
+              - region [ref=e571]:
+                - generic [ref=e572]:
+                  - heading "Markets" [level=2] [ref=e576]
+                  - generic [ref=e577]: Demo data · 10:42 AM
+                - generic [ref=e579]:
+                  - tablist "Market quote type" [ref=e581]:
+                    - tab "Markets" [selected] [ref=e582] [cursor=pointer]
+                    - tab "Crypto" [ref=e584] [cursor=pointer]
+                  - tabpanel [ref=e586]:
+                    - list [ref=e587]:
+                      - listitem [ref=e588]:
+                        - generic [ref=e589]:
+                          - paragraph [ref=e590]: S&P 500
+                          - paragraph [ref=e591]: SPX
+                        - generic [ref=e592]:
+                          - paragraph [ref=e593]: 6,143.82
+                          - paragraph [ref=e594]: +0.42%
+                      - listitem [ref=e597]:
+                        - generic [ref=e598]:
+                          - paragraph [ref=e599]: Nasdaq Composite
+                          - paragraph [ref=e600]: IXIC
+                        - generic [ref=e601]:
+                          - paragraph [ref=e602]: 20,126.11
+                          - paragraph [ref=e603]: +0.58%
+                      - listitem [ref=e606]:
+                        - generic [ref=e607]:
+                          - paragraph [ref=e608]: Dow Jones Industrial Average
+                          - paragraph [ref=e609]: DJIA
+                        - generic [ref=e610]:
+                          - paragraph [ref=e611]: 44,892.30
+                          - paragraph [ref=e612]: "-0.12%"
+                      - listitem [ref=e615]:
+                        - generic [ref=e616]:
+                          - paragraph [ref=e617]: Russell 2000
+                          - paragraph [ref=e618]: RUT
+                        - generic [ref=e619]:
+                          - paragraph [ref=e620]: 2,318.46
+                          - paragraph [ref=e621]: +0.26%
+                      - listitem [ref=e624]:
+                        - generic [ref=e625]:
+                          - paragraph [ref=e626]: FTSE 100
+                          - paragraph [ref=e627]: UKX
+                        - generic [ref=e628]:
+                          - paragraph [ref=e629]: 8,742.19
+                          - paragraph [ref=e630]: "-0.08%"
+                    - paragraph [ref=e633]: Values are fictional placeholders and are not financial data.
+          - region [ref=e634]:
+            - generic [ref=e635]:
+              - heading "Goals" [level=2] [ref=e642]
+              - paragraph [ref=e643]: 3 quarterly goals
+            - generic [ref=e644]:
+              - region [ref=e645]:
+                - heading "Quarterly Goals" [level=2] [ref=e650]
+                - list [ref=e652]:
+                  - listitem [ref=e653]:
+                    - generic [ref=e654]:
+                      - generic [ref=e655]:
+                        - paragraph [ref=e656]: Ship the onboarding redesign
+                        - paragraph [ref=e657]: Work · Usability review on Friday
+                      - generic [ref=e658]: 68%
+                    - 'progressbar "Ship the onboarding redesign: 68%" [ref=e659]': x
+                  - listitem [ref=e662]:
+                    - generic [ref=e663]:
+                      - generic [ref=e664]:
+                        - paragraph [ref=e665]: Build a 20-mile running week
+                        - paragraph [ref=e666]: Fitness · Complete Saturday long run
+                      - generic [ref=e667]: 55%
+                    - 'progressbar "Build a 20-mile running week: 55%" [ref=e668]': x
+                  - listitem [ref=e671]:
+                    - generic [ref=e672]:
+                      - generic [ref=e673]:
+                        - paragraph [ref=e674]: Fund the autumn Italy trip
+                        - paragraph [ref=e675]: Finance · Reach $4,000 saved
+                      - generic [ref=e676]: 42%
+                    - 'progressbar "Fund the autumn Italy trip: 42%" [ref=e677]': x
+              - region [ref=e680]:
+                - heading "Life Goals" [level=2] [ref=e687]
+                - generic [ref=e688]:
+                  - list [ref=e689]:
+                    - listitem [ref=e690]:
+                      - generic [ref=e694]:
+                        - paragraph [ref=e695]: Porsche 911 Turbo
+                        - 'progressbar "Porsche 911 Turbo: 35%" [ref=e696]': x
+                      - generic [ref=e699]: 35%
+                    - listitem [ref=e700]:
+                      - generic [ref=e704]:
+                        - paragraph [ref=e705]: Buy Vacation Home
+                        - 'progressbar "Buy Vacation Home: 15%" [ref=e706]': x
+                      - generic [ref=e709]: 15%
+                    - listitem [ref=e710]:
+                      - generic [ref=e714]:
+                        - paragraph [ref=e715]: Financial Freedom
+                        - 'progressbar "Financial Freedom: 40%" [ref=e716]': x
+                      - generic [ref=e719]: 40%
+                    - listitem [ref=e720]:
+                      - generic [ref=e724]:
+                        - paragraph [ref=e725]: Learn Italian
+                        - 'progressbar "Learn Italian: 20%" [ref=e726]': x
+                      - generic [ref=e729]: 20%
+                    - listitem [ref=e730]:
+                      - generic [ref=e734]:
+                        - paragraph [ref=e735]: Run a Marathon
+                        - 'progressbar "Run a Marathon: 60%" [ref=e736]': x
+                      - generic [ref=e739]: 60%
+                  - button "View all goals" [ref=e741] [cursor=pointer]

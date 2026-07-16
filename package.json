@@ -1,0 +1,51 @@
+{
+  "name": "life-dash-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "vault:validate": "tsx scripts/vault/validate.ts",
+    "vault:build:daily": "tsx scripts/vault/build-daily.ts",
+    "vault:build:week": "tsx scripts/vault/build-week.ts",
+    "vault:build:today": "tsx scripts/vault/build-today.ts",
+    "vault:build:work": "tsx scripts/vault/build-work.ts",
+    "vault:build:fitness": "tsx scripts/vault/build-fitness.ts",
+    "vault:build:goals": "tsx scripts/vault/build-goals.ts",
+    "vault:build:finance": "tsx scripts/vault/build-finance.ts",
+    "vault:sync:today": "tsx scripts/vault/sync-today.ts",
+    "vault:sync:work": "tsx scripts/vault/sync-work.ts",
+    "vault:sync:fitness": "tsx scripts/vault/sync-fitness.ts",
+    "vault:sync:goals": "tsx scripts/vault/sync-goals.ts",
+    "vault:sync:finance": "tsx scripts/vault/sync-finance.ts",
+    "vault:sync:dashboard": "tsx scripts/vault/sync-dashboard.ts",
+    "vault:watch:today": "tsx scripts/vault/watch-today.ts",
+    "vault:watch:dashboard": "tsx scripts/vault/watch-dashboard.ts",
+    "dev:obsidian": "tsx scripts/dev/obsidian.ts",
+    "dev:personal-os": "tsx scripts/dev/personal-os.ts",
+    "test:vault": "tsx --test src/lib/vault-validation/*.test.ts src/lib/vault-adapter/*.test.ts src/lib/dashboard-repository/*.test.ts src/lib/vault-workflow/*.test.ts"
+  },
+  "dependencies": {
+    "@appica/icons-react": "^1.0.0",
+    "@appica/ui-react": "^1.0.0",
+    "next": "16.2.10",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "babel-plugin-react-compiler": "1.0.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.10",
+    "gray-matter": "^4.0.3",
+    "tailwindcss": "^4",
+    "tsx": "^4.23.1",
+    "typescript": "^5",
+    "zod": "^4.4.3"
+  }
+}
